@@ -1,8 +1,8 @@
 # Егор Гаврилов
 
-Java-разработчик · Кстово, Россия
+Java-разработчик | Кстово, Россия
 
-[Сайт](https://oldzoomer.ru/) · [GitHub](https://github.com/oldzoomer-ru) · [LinkedIn](https://www.linkedin.com/in/oldzoomer/) · [work@oldzoomer.ru](mailto:work@oldzoomer.ru)
+[Сайт](https://oldzoomer.ru/) | [GitHub](https://github.com/oldzoomer-ru) | [LinkedIn](https://www.linkedin.com/in/oldzoomer/) | [work@oldzoomer.ru](mailto:work@oldzoomer.ru)
 
 ## Обо мне
 
@@ -12,9 +12,9 @@ Java-разработчик с коммерческим опытом перен�
 
 ## Опыт работы
 
-### AISA IT-Service — Junior Java Developer
+### AISA IT-Service - Junior Java Developer
 
-Апрель — август 2024, Санкт-Петербург
+Апрель - август 2024, Санкт-Петербург
 
 Участвовал в переносе системы планирования бюджета Санкт-Петербурга с Microsoft Access на Java.
 
@@ -58,13 +58,13 @@ Java-разработчик с коммерческим опытом перен�
 
 ## Образование
 
-**МВЕК, Ижевск**
-Среднее профессиональное образование, «Информационные системы и программирование».
-Сентябрь 2021 — февраль 2026.
+**МВЕК, Ижевск**  
+Среднее профессиональное образование, «Информационные системы и программирование».  
+Сентябрь 2021 - февраль 2026.
 
 ## Сертификаты
 
-- [Certified Vaadin 24 Developer](https://vaadin.com/learn/certificate/d95d845a-c586-479d-916b-e08d536462fc) — февраль 2026.
-- [Certified Vaadin 14 Developer](http://vaadin.com/learn/certificate/c8b81823-d458-4e5b-bb3e-72d4b25831fe) — июль 2026.
-- [Cloud.ru Cloud Fundamentals](https://awardme.ru/ru/badges/8168a9f4-2513-456c-92c3-7c72ee6cdfdd) — март 2026.
-- [Cloud.ru Evolution Fundamentals](https://awardme.ru/ru/badges/93602b2c-b7c4-4da3-b4cc-e0d335d04b73) — март 2026.
+- [Certified Vaadin 24 Developer](https://vaadin.com/learn/certificate/d95d845a-c586-479d-916b-e08d536462fc) - февраль 2026.
+- [Certified Vaadin 14 Developer](https://vaadin.com) - июль 2026.
+- [Cloud.ru Cloud Fundamentals](https://awardme.ru/ru/badges/8168a9f4-2513-456c-92c3-7c72ee6cdfdd) - март 2026.
+- [Cloud.ru Evolution Fundamentals](https://awardme.ru/ru/badges/93602b2c-b7c4-4da3-b4cc-e0d335d04b73) - март 2026.
