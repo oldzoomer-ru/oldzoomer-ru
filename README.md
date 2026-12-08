@@ -71,6 +71,6 @@ Java-разработчик: Spring Boot/Data/Security, Vaadin 23–25, GraalVM 
 ## Сертификаты
 
 - [Certified Vaadin 24 Developer](https://vaadin.com/learn/certificate/d95d845a-c586-479d-916b-e08d536462fc) - февраль 2026.
-- [Certified Vaadin 14 Developer](https://vaadin.com) - июль 2026.
+- [Certified Vaadin 14 Developer](https://vaadin.com/learn/certificate/c8b81823-d458-4e5b-bb3e-72d4b25831fe) - июль 2026.
 - [Cloud.ru Cloud Fundamentals](https://awardme.ru/ru/badges/8168a9f4-2513-456c-92c3-7c72ee6cdfdd) - март 2026.
 - [Cloud.ru Evolution Fundamentals](https://awardme.ru/ru/badges/93602b2c-b7c4-4da3-b4cc-e0d335d04b73) - март 2026.
