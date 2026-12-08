@@ -6,9 +6,15 @@ Java-разработчик | Кстово, Россия
 
 ## Обо мне
 
-Java-разработчик с коммерческим опытом переноса legacy-систем с Microsoft Access на Java / Spring Boot и разработки интерфейсов на Vaadin.
+Java-разработчик: Spring Boot/Data/Security, Vaadin 23–25, GraalVM Native, Kafka, PostgreSQL/MS SQL/Redis, Docker/Podman, Testcontainers.
 
-В личных проектах работаю с PostgreSQL, Kafka, Redis и Docker. Участвую в open source.
+Апстрим-контрибьютор: обход Year 2038 в libuuid — принято в основную ветку pkgsrc (NetBSD), PR pkg/59637; изменения из FidoIP-NG вошли в релиз 2.0.4 FidoIP.
+
+С декабря 2024 содержу FidoNet-узел 2:5015/519, а также развиваю форк jnode - фидокомплекта на Java.
+
+Ключевые результаты: индексация 1M+ записей за 30 минут вместо 3 дней (NodehistJ), миграция бюджетного планирования СПб с MS Access на Java 17/Spring Boot (AISA, >20 модулей).
+
+Формат сотрудничества: удалённо по России (готов к разным часовым поясам), офис/гибрид в Нижнем Новгороде/Кстово.
 
 ## Опыт работы
 
